@@ -1,0 +1,8 @@
+[guided-review]
+
+server=t
+allowed_servers =s\
+allowed_issuers=$hq\
+#p
+
+"c
